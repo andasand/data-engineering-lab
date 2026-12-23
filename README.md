@@ -1116,3 +1116,7 @@ We'll see which happens first.
 **---**
 
 ****Built while learning data engineering one questionable CSV at a time.****
+
+## Capstone-style project documentation
+
+See the [capstone dossier](docs/capstone/README.md) for the project question, evidence, requirements, architecture diagram, ethical and sustainability considerations, illustrative code, evaluation plan and reflection. This is a documentation framework; it does not imply course approval or validated deployment.
